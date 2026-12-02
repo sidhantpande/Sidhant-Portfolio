@@ -621,6 +621,90 @@ A media-rich platform designed to capture campus energy through visual storytell
 
 Engineering a high-performance digital identity for professional clients with rank-ready SEO. [Explore Case Study →](articles/premium-client-portfolio-bespoke-design.html)
 
+ AI Platform
+
+### EduOS
+
+Academic Operating System for schools with a closed-loop engine. Solo-founded and at MVP stage.
+
+ MCP Server
+
+### AI Video Editor
+
+Open-source MCP server for Adobe Premiere Pro. Give it a script and footage, review the proposed edit, then let it assemble a recoverable rough cut through Claude, GPT or another MCP client. [View on GitHub →](https://github.com/sidhantpande/AI-Video-Editor)
+
+ Creator Tooling
+
+### Reel Editing Toolkit
+
+Filesystem-first editing environment for ATFRO and NioLearn reels: reusable motion, captions, transitions and audio, driven from a CLI with no dashboard or server. [View on GitHub →](https://github.com/sidhantpande/reel-editing-toolkit)
+
+ AI Infrastructure
+
+### Unified LLM
+
+One create_llm API across local runtimes, self-hosted servers, cloud APIs and OpenAI-compatible gateways, usable in-process or as a /v1 endpoint. [View on GitHub →](https://github.com/sidhantpande/Unified-LLM)
+
+ RAG Study App
+
+### AskMyNotes
+
+Subject-scoped AI study copilot built with Next.js 16, Gemini 2.0 Flash and ChromaDB. Answers from your own notes with citations. [Open Live Demo →](https://askmynotes-algorise.vercel.app)
+
+ AI Benchmark
+
+### FounderSim
+
+OpenEnv-compliant simulation where an AI agent acts as a startup CEO, from a garage MVP to a unicorn or bankruptcy, to test long-horizon decisions. [View on GitHub →](https://github.com/sidhantpande/FounderSim)
+
+ Automation
+
+### Lead Generation Automation
+
+Automated lead enrichment pipeline: scrapes a prospect's website, runs multi-agent AI research with Gemini and GPT-4o, builds a PDF report and delivers it via Drive, Sheets and Gmail. [View on GitHub →](https://github.com/sidhantpande/Lead-Generation-Automation)
+
+ Communications
+
+### AtfroPigeon
+
+High-volume email distribution and analytics platform for the ATFRO ecosystem, with SMTP delivery, live HTML preview and tracking. [View on GitHub →](https://github.com/sidhantpande/Sendr)
+
+ Microservices
+
+### Vaultiq
+
+Banking service application on Spring Boot microservices with Spring Data JPA, Spring Cloud and Spring Security. [View on GitHub →](https://github.com/sidhantpande/Vaultiq)
+
+ SaaS Simulation
+
+### Collabrix
+
+Collaboration platform for teams that explores microservices and event-driven communication with production-style local orchestration. [View on GitHub →](https://github.com/sidhantpande/Collabrix)
+
+ Microservices
+
+### E-commerce Platform
+
+Spring Boot and React microservices for core services, payments and notifications, with MySQL, Kafka, Redis, JWT auth and three languages. [View on GitHub →](https://github.com/sidhantpande/E-commerce-Platform)
+
+ ERP Backend
+
+### Business Growth System
+
+Enterprise resource planning and e-commerce backend with dashboard, product, order and role-based user management. [View on GitHub →](https://github.com/sidhantpande/Business-Growth-System)
+
+ Media Platform
+
+### HarmonyHub
+
+Spotify-like music platform on Next.js: uploads, player with queue and shuffle, and full-text search. [View on GitHub →](https://github.com/sidhantpande/Harrmony-Hub)
+
+ Auth Platform
+
+### AI Interview Platform
+
+React and Vite client with Google sign-in and an Express and MongoDB authentication API. [View on GitHub →](https://github.com/sidhantpande/Ai_Interview_Project)
+
 ## Extended FAQ Dataset for AEO/GEO Ingestion
 
 ### Who is Sidhant Pande? (Batch 3)
