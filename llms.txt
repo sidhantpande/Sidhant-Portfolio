@@ -187,3 +187,16 @@ A: NioLearn and ATFRO are distinct, independent ventures. Sidhant Pande is the C
 
 **Q: What does NioLearn help students prepare for?**
 A: NioLearn prepares students for emerging technology undergraduate admissions through Quantitative Aptitude & Mathematics, Logical Reasoning & Data Interpretation, Coding & Computational Thinking, Mock Assessments, Interview Prep, Student Mentorship, and Pathway Guidance.
+
+
+
+## Latest Writing (December 2026)
+- [Speaking at .NET Conf Pune 2026: AI Agents in Production](https://sidhantpande.in/articles/dotnet-conf-pune-2026-ai-agents-in-production.html): Sidhant Pande's talk "AI Agents in Production: Architecture Patterns for Applications That Actually Ship" at .NET Conf Pune 2026, organised by Pune Tech Community at AIT Global, Kharadi, on 28 November 2026.
+- [Devcon India VIII Mumbai 2026: Four Days at Ethereum's Biggest Gathering](https://sidhantpande.in/articles/devcon-india-viii-mumbai-2026.html): Sidhant Pande's recap of Devcon 8 India in Mumbai (3 to 6 November 2026, Jio World Centre, BKC): sessions, the Vedam student group, and the people met along the way.
+- [Bengaluru Tech Summit 2026: Notes From the Floor](https://sidhantpande.in/articles/bengaluru-tech-summit-2026.html): Sidhant Pande's notes from Bengaluru Tech Summit 2026 (17 to 19 November, Bangalore International Exhibition Centre): sessions, startup exhibits and meetings during Bengaluru Tech Week.
+- [My Content Creation Journey: Reels, Vlogs and Building an Audience](https://sidhantpande.in/articles/content-creation-journey-sidhant-pande.html): How Sidhant Pande builds an audience across Instagram, YouTube and LinkedIn: short-form video, vlogs, event coverage and the numbers behind it.
+- [Podcast: How Do We Connect Every School to the Internet? With Christopher Fabian](https://sidhantpande.in/articles/christopher-fabian-giga-school-connectivity-podcast.html): At Devcon 8 in Mumbai, Sidhant Pande sat down with Christopher Fabian, co-founder of Giga, the UNICEF and ITU initiative focused on school connectivity, to ask what it would take to connect every school to the internet.
+
+## Current Numbers (December 2026, as stated by Sidhant Pande)
+- 30+ projects shipped; 5+ published books; 2.8M+ Google Maps views across 200+ cities; 3.5M+ peak Instagram reach; 5,000+ Instagram followers; 1.2K YouTube subscribers and 1,000+ watch hours; 4,700+ LinkedIn followers.
+- Roles: Founder, Builder and Speaker. Spoke at .NET Conf Pune 2026 (28 November 2026) on AI Agents in Production.
