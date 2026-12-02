@@ -61,6 +61,11 @@
       "@type": "Person",
       "@id": "https://sidhantpande.in/#person",
       "name": "Sidhant Pande",
+      "email": "mailto:sidhantpande222@gmail.com",
+      "telephone": "+919322236146",
+      "address": {"@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN"},
+      "contactPoint": {"@type": "ContactPoint", "contactType": "business inquiries", "email": "sidhantpande222@gmail.com", "telephone": "+919322236146", "areaServed": "IN", "availableLanguage": ["en", "hi"]},
+      "knowsAbout": ["AI agents", "Systems architecture", "Web3", "Full-stack development", "Content creation"],
       "url": "https://sidhantpande.in/",
       "image": "https://sidhantpande.in/profile.webp",
       "jobTitle": "CEO of ATFRO & Co-Founder of NioLearn",
@@ -369,6 +374,8 @@
       ]
     }
     </script>
+  <link rel="alternate" type="text/markdown" href="/index.md" title="Markdown version">
+  <link rel="describedby" type="text/plain" href="/llms.txt">
 </head>
 
 <body>
@@ -965,7 +972,7 @@
               <span class="skill-tag"><i class="devicon-javascript-plain colored"></i> JavaScript
                 (ES6+)</span>
               <span class="skill-tag"><i class="devicon-react-original colored"></i> React.js</span>
-              <span class="skill-tag"><i class="devicon-angular-plain colored"></i> Angular</span>
+              <span class="skill-tag"><i class="devicon-angular-plain colored"></i> Angular (Advanced)</span>
               <span class="skill-tag"><i class="devicon-tailwindcss-original colored"></i> Tailwind
                 CSS</span>
               <span class="skill-tag"><i class="fas fa-mobile-alt"></i> Responsive Design</span>
@@ -1013,24 +1020,13 @@
             </div>
             <div class="skill-tags">
               <span class="skill-tag"><i class="fas fa-sitemap"></i> System Design</span>
+              <span class="skill-tag"><i class="fas fa-layer-group"></i> Full Stack Architecture</span>
+              <span class="skill-tag"><i class="fas fa-cloud"></i> Cloud Deployment</span>
               <span class="skill-tag"><i class="fas fa-cubes"></i> Web3 & Crypto</span>
               <span class="skill-tag"><i class="fas fa-microchip"></i> LLM Fine-tuning</span>
               <span class="skill-tag"><i class="fas fa-robot"></i> AI Agents</span>
               <span class="skill-tag"><i class="fas fa-diagram-project"></i> Agent Architecture</span>
               <span class="skill-tag"><i class="fas fa-microphone"></i> Public Speaking</span>
-            </div>
-          </div>
-          <div class="skill-category cat-learning">
-            <div class="skill-cat-header">
-              <i class="fas fa-brain"></i>
-              <h3>Currently Learning</h3>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><i class="devicon-angular-plain colored"></i> Angular
-                (Advanced)</span>
-              <span class="skill-tag"><i class="fas fa-layer-group"></i> Full Stack Architecture</span>
-              <span class="skill-tag"><i class="fas fa-sitemap"></i> System Design</span>
-              <span class="skill-tag"><i class="fas fa-cloud"></i> Cloud Deployment</span>
             </div>
           </div>
         </div>
@@ -2397,6 +2393,8 @@
             <li><a href="about.html">About <i class="fas fa-arrow-right"></i></a></li>
             <li><a href="projects.html">Projects <i class="fas fa-arrow-right"></i></a></li>
             <li><a href="blog.html">Blog / Writing <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="contact.html">Contact <i class="fas fa-arrow-right"></i></a></li>
+            <li><a href="terms.html">Terms <i class="fas fa-arrow-right"></i></a></li>
           </ul>
         </div>
 
@@ -2411,6 +2409,7 @@
             </li>
             <li><a href="https://www.instagram.com/sidhantpande.in/" target="_blank">Instagram <i
                   class="fas fa-arrow-right"></i></a></li>
+          <li><a href="mailto:sidhantpande222@gmail.com">Email <i class="fas fa-arrow-right"></i></a></li>
           </ul>
         </div>
       </div>
@@ -4203,6 +4202,29 @@
     </section>
   </div>
 
+<script>
+  /* WebMCP: read-only site info tool for browser agents */
+  (function () {
+    if (!window.navigator || !navigator.modelContext || typeof navigator.modelContext.registerTool !== "function") return;
+    var info = {
+      name: "Sidhant Pande", role: "Founder, Builder and Speaker", location: "Pune, Maharashtra, India",
+      companies: ["ATFRO Systems (CEO and co-founder)", "NioLearn (co-founder, Head of Business)"],
+      email: "sidhantpande222@gmail.com", contact_page: "https://sidhantpande.in/contact.html",
+      pages: {about: "https://sidhantpande.in/about.html", projects: "https://sidhantpande.in/projects.html", blog: "https://sidhantpande.in/blog.html"},
+      llms_txt: "https://sidhantpande.in/llms.txt",
+      links: {github: "https://github.com/sidhantpande", linkedin: "https://linkedin.com/in/sidhantpande", x: "https://x.com/SidhantPande_", instagram: "https://www.instagram.com/sidhantpande.in/", youtube: "https://www.youtube.com/@simplysidhant"}
+    };
+    try {
+      navigator.modelContext.registerTool({
+        name: "get_site_info",
+        description: "Read-only. Returns public information about Sidhant Pande and this portfolio: role, companies, location, public email, key page URLs and social links.",
+        inputSchema: {type: "object", properties: {}, additionalProperties: false},
+        annotations: {readOnlyHint: true},
+        execute: async function () { return {content: [{type: "text", text: JSON.stringify(info)}]}; }
+      });
+    } catch (e) {}
+  })();
+  </script>
 </body>
 
 </html>

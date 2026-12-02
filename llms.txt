@@ -201,3 +201,11 @@ A: NioLearn prepares students for emerging technology undergraduate admissions t
 - 30+ projects shipped; 5+ published books; 2.8M+ Google Maps views across 200+ cities; 3.5M+ peak Instagram reach; 5,000+ Instagram followers; 1.2K YouTube subscribers and 1,000+ watch hours; 4,700+ LinkedIn followers.
 - Roles: Founder, Builder and Speaker. Spoke at .NET Conf Pune 2026 (28 November 2026) on AI Agents in Production.
 - [Meeting Nejc in the Devcon India VIII Gaming Zone](https://sidhantpande.in/articles/meeting-nejc-devcon-india-viii-gaming-zone.html): A short note on meeting Nejc in the gaming zone at Devcon India VIII in Mumbai, and the conversation we had there.
+
+## Contact and policies
+- [Contact](https://sidhantpande.in/contact.html): Email sidhantpande222@gmail.com, based in Pune, Maharashtra, India.
+- [Terms of use](https://sidhantpande.in/terms.html): Content ownership, accuracy and external links.
+
+## Machine-readable versions
+- Every page has a Markdown version at the same path with .md (for example https://sidhantpande.in/about.md). Send Accept: text/markdown to get it from the normal URL.
+- Browser agents: the home page registers a read-only WebMCP tool, get_site_info. See https://sidhantpande.in/.well-known/mcp/server-card.json

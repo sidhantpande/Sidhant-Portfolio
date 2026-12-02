@@ -5,6 +5,7 @@ User-agent: *
 Allow: /
 Disallow: /private/
 Disallow: /drafts/
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 # Explicitly Optimized for AI Crawlers & RAG Systems
 User-agent: GPTBot
@@ -54,4 +55,3 @@ Allow: /
 
 # Sitemap
 Sitemap: https://sidhantpande.in/sitemap.xml
-Sitemap: https://sidhantpande.in/llms.txt
