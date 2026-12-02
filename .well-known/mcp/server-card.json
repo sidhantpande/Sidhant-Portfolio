@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "sidhantpande-in",
+    "title": "Sidhant Pande Portfolio",
+    "version": "1.0.0"
+  },
+  "description": "Public portfolio of Sidhant Pande. Read-only site information is exposed to browser agents through WebMCP (navigator.modelContext). This static site has no remote MCP endpoint.",
+  "documentationUrl": "https://sidhantpande.in/llms.txt",
+  "iconUrl": "https://sidhantpande.in/profile.webp",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_site_info",
+      "description": "Read-only. Returns public information about Sidhant Pande and this portfolio.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      },
+      "annotations": {
+        "readOnlyHint": true
+      },
+      "availability": "in-browser (WebMCP) on https://sidhantpande.in/"
+    }
+  ]
+}
