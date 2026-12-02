@@ -11,23 +11,45 @@ A founder's view of the 29th edition of Bengaluru Tech Summit, themed AI & Beyon
 
 ## The Event
 
-The **29th edition of Bengaluru Tech Summit** ran from 17 to 19 November 2026 at the Bangalore International Exhibition Centre (BIEC), under the theme **AI & Beyond**. I was in Bengaluru for the week as the founder of ATFRO, with a plan of sessions, meetings and content to capture.
+The **29th edition of Bengaluru Tech Summit** ran from 17 to 19 November 2026 at the Bangalore International Exhibition Centre (BIEC), under the theme **AI & Beyond**. I was in Bengaluru for the week of the summit, often called Bengaluru Tech Week, as the founder of ATFRO and to capture content.
 
-## Sessions
+![Stage lighting and screens in the main hall at Bengaluru Tech Summit 2026](../img/blog/bengaluru-tech-summit-2026-main-stage.webp)
 
-I sat in on sessions, including the France GIA session on innovation, AI and digital collaboration between India and France on 17 November, and took the free masterclasses on 18 November.
+The main hall.
+
+## The Summit in Numbers
+
+According to the [official summit site](https://www.bengalurutechsummit.com/), BTS 2026 closed with:
+- 72,372 total attendees from 64 countries
+- 1,518 exhibitors and 923 startups
+- 704 speakers across 162 sessions
+- 11,257 conference delegates and 61,115 business visitors
+
+The organisers also report 100% waste segregation at source and 52 water stations under the Green BTS programme, and say the 30th edition returns on 17 to 19 November 2027 at BIEC.
+
+## What the Summit Offers
+
+The official programme mixed an international exhibition, B2B and B2G partnering, product launches, a multitrack conference, a Future Makers Conclave, industry roundtables, and awards for IT, startups and investors, and smart bio. The conference ran on named stages including Trends, Circuit (electronics, semiconductors and ESDM) and Life (health, biotech and AI).
+
+## Sessions I Saw
+
+One session I attended was the France GIA session on 17 November: "Innovation, AI and Digital: At the Heart of Indo-French Collaboration".
+
+![Slide titled Innovation, AI and Digital: At the Heart of Indo-French Collaboration at Bengaluru Tech Summit 2026](../img/blog/bengaluru-tech-summit-2026-france-gia-session-slide.webp)
+
+The France GIA session slide, 17 November 2026.
 
 ## The Exhibition Floor
 
-Most of the summit's energy was on the floor: startup booths, country pavilions, and hardware demos. I spent a lot of time in Hall 4 talking to founders about what they are building.
+Much of the summit's energy was on the exhibition floor in the halls at BIEC, with startup booths and technology showcases. One booth that caught my eye showed a compact kit of connected health devices.
 
-## Meetings and Takeaways
+![Case of health monitoring devices on display at a startup exhibit at Bengaluru Tech Summit 2026](../img/blog/bengaluru-tech-summit-2026-startup-exhibit.webp)
 
-Alongside the sessions I took meetings with founders and ecosystem people. The main takeaway: the best conversations happen at the booths, not on the stages, and the more specific your question, the better the answer.
+A startup exhibit at the summit.
 
 ## Keep Reading
 
-Next: my [Devcon India VIII recap](devcon-india-viii-mumbai-2026.html) and the [.NET Conf Pune talk](dotnet-conf-pune-2026-ai-agents-in-production.html).
+The same month I was at [Devcon India VIII recap](devcon-india-viii-mumbai-2026.html) in Mumbai and spoke at [.NET Conf Pune](dotnet-conf-pune-2026-ai-agents-in-production.html).
 
  [← Return to Writing](../blog.html)
 
