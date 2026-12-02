@@ -200,3 +200,4 @@ A: NioLearn prepares students for emerging technology undergraduate admissions t
 ## Current Numbers (December 2026, as stated by Sidhant Pande)
 - 30+ projects shipped; 5+ published books; 2.8M+ Google Maps views across 200+ cities; 3.5M+ peak Instagram reach; 5,000+ Instagram followers; 1.2K YouTube subscribers and 1,000+ watch hours; 4,700+ LinkedIn followers.
 - Roles: Founder, Builder and Speaker. Spoke at .NET Conf Pune 2026 (28 November 2026) on AI Agents in Production.
+- [Meeting Nejc in the Devcon India VIII Gaming Zone](https://sidhantpande.in/articles/meeting-nejc-devcon-india-viii-gaming-zone.html): A short note on meeting Nejc in the gaming zone at Devcon India VIII in Mumbai, and the conversation we had there.
