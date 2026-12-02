@@ -1,0 +1,31 @@
+# Managed by Sidhant Pande portfolio maintenance
+AddType text/markdown .md
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# www -> non-www (single redirect; https/http is handled by the host CDN)
+RewriteCond %{HTTP_HOST} ^www\.sidhantpande\.in$ [NC]
+RewriteRule ^(.*)$ https://sidhantpande.in/$1 [R=301,L]
+# Markdown content negotiation
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^$ index.md [L]
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1.md -f
+RewriteRule ^(.+)\.html$ $1.md [L]
+</IfModule>
+<IfModule mod_alias.c>
+Redirect 301 /articles/brand-systems-framework.html https://sidhantpande.in/articles/atfro-transformation-framework.html
+Redirect 301 /articles/omnichannel-social-dashboard.html https://sidhantpande.in/articles/atfro-studio-social-dashboard.html
+Redirect 301 /projects/client-portfolio.html https://sidhantpande.in/articles/premium-client-portfolio-bespoke-design.html
+Redirect 301 /projects/esports-platform.html https://sidhantpande.in/articles/building-an-esports-platform-with-threejs-and-firebase.html
+Redirect 301 /projects/code-nexus.html https://sidhantpande.in/articles/codenexus-community-platform.html
+Redirect 301 /projects/study-buddy.html https://sidhantpande.in/projects.html
+Redirect 301 /projects/noesis-techfest.html https://sidhantpande.in/articles/noesis-techfest-digital-infrastructure.html
+Redirect 301 /projects/nova-ai.html https://sidhantpande.in/articles/nova-ai-intelligent-companion.html
+Redirect 301 /projects/jarvis-ai.html https://sidhantpande.in/articles/jarvis-ai-holographic-system.html
+Redirect 301 /projects/cultural-club.html https://sidhantpande.in/articles/cultural-club-immersive-experience.html
+Redirect 301 /projects/vst-student-website.html https://sidhantpande.in/projects.html
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+Header append Vary Accept
+</IfModule>
