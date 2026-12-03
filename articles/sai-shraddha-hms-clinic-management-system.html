@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sai Shraddha HMS: A Real-Time Clinic Management System by ATFRO | Sidhant Pande</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="canonical" href="https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html">
+    <meta name="description" content="How ATFRO built Sai Shraddha HMS (SSH Clinic): a hospital management system with a real-time patient queue, Expo mobile apps, a Next.js staff portal, a Fastify API and Supabase.">
+    <meta name="keywords" content="hospital management system, clinic software, Fastify, Next.js, Expo, Supabase, real-time queue, ATFRO, Sidhant Pande">
+    <meta name="author" content="Sidhant Pande">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="Sidhant Pande Portfolio">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Sai Shraddha HMS: A Real-Time Clinic Management System by ATFRO | Sidhant Pande">
+    <meta property="og:description" content="How ATFRO built Sai Shraddha HMS (SSH Clinic): a hospital management system with a real-time patient queue, Expo mobile apps, a Next.js staff portal, a Fastify API and Supabase.">
+    <meta property="og:url" content="https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html">
+    <meta property="og:image" content="https://sidhantpande.in/img/blog/ssh-clinic-hms-architecture.webp">
+    <meta property="og:image:alt" content="Architecture diagram of Sai Shraddha HMS showing the Fastify API, Next.js web portal, Expo mobile app and Supabase database">
+    <meta property="article:published_time" content="2026-12-03">
+    <meta property="article:author" content="Sidhant Pande">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@SidhantPande_">
+    <meta name="twitter:creator" content="@SidhantPande_">
+    <meta name="twitter:title" content="Sai Shraddha HMS: A Real-Time Clinic Management System by ATFRO">
+    <meta name="twitter:description" content="How ATFRO built Sai Shraddha HMS (SSH Clinic): a hospital management system with a real-time patient queue, Expo mobile apps, a Next.js staff portal, a Fastify API and Supabase.">
+    <meta name="twitter:image" content="https://sidhantpande.in/img/blog/ssh-clinic-hms-architecture.webp">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html#article",
+      "headline": "Sai Shraddha HMS: A Real-Time Clinic Management System by ATFRO",
+      "description": "How ATFRO built Sai Shraddha HMS (SSH Clinic): a hospital management system with a real-time patient queue, Expo mobile apps, a Next.js staff portal, a Fastify API and Supabase.",
+      "author": {
+        "@id": "https://sidhantpande.in/#person"
+      },
+      "publisher": {
+        "@id": "https://sidhantpande.in/#person"
+      },
+      "mainEntityOfPage": "https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html",
+      "url": "https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html",
+      "image": "https://sidhantpande.in/img/blog/ssh-clinic-hms-architecture.webp",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "inLanguage": "en-IN",
+      "keywords": "hospital management system, clinic software, Fastify, Next.js, Expo, Supabase, real-time queue, ATFRO, Sidhant Pande"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sidhantpande.in/#person",
+      "name": "Sidhant Pande",
+      "url": "https://sidhantpande.in/",
+      "jobTitle": "Founder, Builder and Speaker",
+      "sameAs": [
+        "https://github.com/sidhantpande",
+        "https://www.linkedin.com/in/sidhantpande",
+        "https://x.com/SidhantPande_",
+        "https://www.instagram.com/sidhantpande.in/",
+        "https://www.youtube.com/@simplysidhant"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://sidhantpande.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://sidhantpande.in/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Sai Shraddha HMS: A Real-Time Clinic Management System by ATFRO",
+          "item": "https://sidhantpande.in/articles/sai-shraddha-hms-clinic-management-system.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="subpage article-page">
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../" class="logo">SIDHANT<span>.</span></a>
+            <div class="nav-links">
+                <a href="../">Home</a>
+                <a href="../about.html">About</a>
+                <a href="../projects.html">Projects</a>
+                <a href="../blog.html" class="active">Blog</a>
+                <a href="../#contact" class="nav-btn">Let's Talk</a>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <article class="article-content">
+            <header class="article-header">
+                <div class="container">
+                    <span class="section-subtitle">CASE STUDY • HEALTHCARE</span>
+                    <h1 class="section-title">Sai Shraddha HMS: <span class="gradient-text">Real-Time Clinic Software.</span></h1>
+                    <p class="section-desc-left">A look at the architecture behind a clinic management system built at ATFRO: four modules, one real-time queue and strict separation between patients, doctors and staff.</p>
+                </div>
+            </header>
+            <section class="article-body">
+                <div class="container">
+                    <div class="grid-12">
+                        <div class="col-span-8">
+<div class="content-block"><h2>What It Is</h2><p><strong>Sai Shraddha HMS</strong>, also called SSH Clinic, is a hospital management system built by <a href="https://atfro.com/" target="_blank" rel="noopener noreferrer">ATFRO</a> for a clinic client. The goal is a production-grade system for clinics that need real-time queuing, native mobile interfaces for patients, and reactive web panels for the staff who run the day.</p><p>I am sharing the technical shape of the project here. Patient data, credentials and client records are private and are not part of this write-up.</p></div><div class="content-block"><h2>The Problem a Clinic Queue Has</h2><p>In a busy clinic the queue is the product. Patients want to know when they are next. Receptionists need to move people between doctors. Doctors need to see who is waiting without refreshing a page. A queue that updates a minute late creates crowding at the front desk, so the design starts with instant updates.</p></div><div class="content-block"><h2>Four Modules, One Workspace</h2><p>The repository is organised as a clean multi-module workspace so each part can change without touching the others:</p><ul><li><strong>api/</strong> is a Fastify server in strict TypeScript. It holds the REST APIs and the queue engine.</li><li><strong>web/</strong> is a Next.js 14 portal with the App Router and React Server Components. Doctors and receptionists use its dashboards.</li><li><strong>mobile/</strong> is an Expo SDK 54 app for patients and staff, written for native execution with React Native.</li><li><strong>supabase/</strong> holds the migrations, SQL schemas and realtime triggers for the PostgreSQL database.</li></ul><figure style="margin:1.5rem 0;"><img src="../img/blog/ssh-clinic-hms-architecture.webp" alt="Architecture diagram of Sai Shraddha HMS showing the Fastify API, Next.js web portal, Expo mobile app and Supabase database" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:12px;border:1px solid var(--border)"><figcaption style="font-size:.85rem;opacity:.7;margin-top:.5rem">The four modules of Sai Shraddha HMS.</figcaption></figure></div><div class="content-block"><h2>Real-Time Queue Updates</h2><p>Queue status is pushed rather than polled. The database broadcasts changes through Supabase Postgres Changes, a change data capture channel, so a status update reaches every connected screen instantly. That keeps the patient app, the reception panel and the doctor view looking at the same queue.</p></div><div class="content-block"><h2>The Mobile App</h2><p>The patient and staff app uses Expo Router v3 for file-based navigation and NativeWind v4, which brings Tailwind-style styling to React Native. State lives in Zustand with persistent storage, so the app opens with its last known state while it reconnects. Animations use React Native Reanimated and SVG modules.</p></div><div class="content-block"><h2>The Staff Web Portal</h2><p>The web portal uses Next.js 14 with Tailwind CSS and a custom colour palette in slate and blue. Zustand handles client state and Axios calls the API. Doctors and receptionists get different dashboards from the same codebase.</p></div><div class="content-block"><h2>Security and Access</h2><p>Sign-in uses Supabase Auth with phone-based password login and identity linking. The API verifies Supabase JWTs before it allows database writes. In the mobile app, the patient, doctor and staff areas sit behind Expo Router's Stack.Protected guards, so a signed-out user cannot reach a protected screen. When the session ends, the app returns to the public landing screen.</p></div><div class="content-block"><h2>What I Learned</h2><p>Three points came out of this build. Keep the queue logic in one place on the server. Let the database broadcast changes instead of writing your own sync. And separate the roles in the navigation tree, not only in the API.</p></div><div class="content-block"><h2>Keep Reading</h2><ul><li><a href="my-dental-skin-clinic-os-connected-clinic-platform.html">My Dental & Skin Clinic OS: another clinic system by ATFRO</a></li><li><a href="atfro-transformation-framework.html">The ATFRO transformation framework</a></li><li><a href="../projects.html">All projects by Sidhant Pande</a></li></ul></div>
+                            <div style="margin-top: 5rem; border-top: 1px solid var(--border); padding-top: 2rem;">
+                                <a href="../blog.html" class="back-link">← Return to Writing</a>
+                            </div>
+                        </div>
+                        <aside class="col-span-4 article-sidebar">
+<div class="sidebar-card glass"><h3>Project</h3><ul class="clean-list"><li><strong>Type:</strong> Hospital management system</li><li><strong>Built by:</strong> ATFRO</li><li><strong>Status:</strong> Private client project</li></ul></div><div class="sidebar-card glass"><h3>Stack</h3><ul class="clean-list"><li><strong>API:</strong> Fastify, TypeScript</li><li><strong>Web:</strong> Next.js 14</li><li><strong>Mobile:</strong> Expo SDK 54</li><li><strong>Data:</strong> Supabase PostgreSQL</li></ul></div><div class="sidebar-card glass"><h3>Official Links</h3><div class="sidebar-links"><a href="https://atfro.com/" target="_blank" rel="noopener noreferrer" class="sidebar-link-item"><i class="fas fa-globe"></i><span>ATFRO</span></a><a href="../projects.html" target="_blank" rel="noopener noreferrer" class="sidebar-link-item"><i class="fas fa-folder-open"></i><span>All projects</span></a></div></div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+        </article>
+</main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links-grid">
+                <div class="footer-brand">
+                    <div class="brand-main">
+                        <a href="../" class="logo">SIDHANT<span>.</span></a>
+                        <div class="brand-meta">
+                            <div class="footer-status" title="All services running normally">
+                                <span class="status-dot"></span>
+                                <span>Systems Operational</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Architecting high-performance systems and transformative digital experiences for the next generation of startups.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="../">Home <i class="fas fa-arrow-right"></i></a></li>
+                        <li><a href="../about.html">About <i class="fas fa-arrow-right"></i></a></li>
+                        <li><a href="../projects.html">Projects <i class="fas fa-arrow-right"></i></a></li>
+                        <li><a href="../blog.html">Blog / Writing <i class="fas fa-arrow-right"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com/in/sidhantpande" target="_blank">LinkedIn <i class="fas fa-arrow-right"></i></a></li>
+                        <li><a href="https://x.com/SidhantPande_" target="_blank">Twitter / X <i class="fas fa-arrow-right"></i></a></li>
+                        <li><a href="https://github.com/sidhantpande" target="_blank">GitHub <i class="fas fa-arrow-right"></i></a></li>
+                        <li><a href="https://www.instagram.com/sidhantpande.in/" target="_blank">Instagram <i class="fas fa-arrow-right"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sidhant Pande. All Rights Reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://x.com/SidhantPande_" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://linkedin.com/in/sidhantpande" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/sidhantpande" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/sidhantpande.in/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="../script.js"></script>
+</body>
+
+</html>
+
