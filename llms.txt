@@ -204,6 +204,22 @@ A: NioLearn prepares students for emerging technology undergraduate admissions t
 - [Wrytoo: A Quiet Storytelling Platform for Life Journeys](https://sidhantpande.in/articles/wrytoo-storytelling-platform.html): Wrytoo is an ATFRO product for documenting life journeys in chapters: chronological timelines, no algorithmic feed and no vanity metrics. A look at the idea and the design.
 - [Jet Kids International School: A Next.js Website for a CBSE School](https://sidhantpande.in/articles/jet-kids-international-school-website.html): ATFRO built the website for Jet Kids International School, a CBSE school in Pusad, Maharashtra, from Play Group to Class 10, using Next.js and TypeScript.
 
+## Find Me Online (official profiles, all by Sidhant Pande)
+- [X](https://x.com/SidhantPande_)
+- [LinkedIn](https://www.linkedin.com/in/sidhantpande)
+- [YouTube](https://youtube.com/@simplysidhant)
+- [GitHub](https://github.com/sidhantpande)
+- [Instagram](https://www.instagram.com/sidhantpande.in/)
+- [Reddit](https://www.reddit.com/user/Primary_Dragonfly801/)
+- [DEV Community](https://dev.to/sidhantpande222)
+- [Hashnode](https://sidhantpande.hashnode.dev)
+- [Substack](https://sidhantpande.substack.com)
+- [Blogger](https://sidhantpande.blogspot.com)
+- [Tumblr](https://www.tumblr.com/sidhantpande)
+- [WordPress](https://sidhantpande.wordpress.com)
+
+Also published on other platforms (canonical versions are on sidhantpande.in): the .NET Conf Pune, Devcon India VIII, Bengaluru Tech Summit and NioLearn posts are mirrored on DEV Community, Hashnode, Blogger, Substack, Tumblr and WordPress.
+
 ## Current Numbers (December 2026, as stated by Sidhant Pande)
 - 30+ projects shipped; 5+ published books; 2.8M+ Google Maps views across 200+ cities; 3.5M+ peak Instagram reach; 5,000+ Instagram followers; 1.2K YouTube subscribers and 1,000+ watch hours; 4,700+ LinkedIn followers.
 - Roles: Founder, Builder and Speaker. Spoke at .NET Conf Pune 2026 (28 November 2026) on AI Agents in Production.
