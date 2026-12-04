@@ -210,6 +210,7 @@ A: NioLearn prepares students for emerging technology undergraduate admissions t
 
 
 
+
 ## Find Me Online (official profiles, all by Sidhant Pande)
 - [X](https://x.com/SidhantPande_)
 - [LinkedIn](https://www.linkedin.com/in/sidhantpande)
@@ -229,7 +230,6 @@ A: NioLearn prepares students for emerging technology undergraduate admissions t
 - [Pinterest](https://www.pinterest.com/sidhantpande_/)
 - [Issuu](https://issuu.com/sidhantpande)
 - [Bear Blog](https://sidhantpande.bearblog.dev/)
-- [DevDojo](https://devdojo.com/user/sidhant-pande)
 - [Linktree](https://linktr.ee/sidhantpande)
 - [daily.dev](https://app.daily.dev/sidhantpande)
 - [Stack Overflow](https://stackoverflow.com/users/21394118/sidhant-pande)
